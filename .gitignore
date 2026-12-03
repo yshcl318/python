@@ -1,0 +1,7 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地敏感文件，不纳入版本库
+rsa_key.pem
+port_scan_report.json
